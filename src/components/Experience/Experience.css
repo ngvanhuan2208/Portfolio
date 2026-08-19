@@ -1,0 +1,117 @@
+.experience {
+  padding: 128px 80px;
+}
+
+.experience__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.experience__header {
+  margin-bottom: 64px;
+}
+
+.experience__label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.experience__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience__item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding: 40px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.experience__item:last-child {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.experience__item-role {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--color-text-secondary);
+}
+
+.experience__item-company {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.experience__item-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.experience__item-period {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-accent);
+  align-self: flex-end;
+}
+
+.experience__item-desc {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  text-align: right;
+}
+
+@media (max-width: 1023px) {
+  .experience {
+    padding: 96px 40px;
+  }
+
+  .experience__item {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 32px 0;
+  }
+
+  .experience__item-period {
+    align-self: flex-start;
+  }
+
+  .experience__item-desc {
+    text-align: left;
+  }
+}
+
+@media (max-width: 767px) {
+  .experience {
+    padding: 64px 24px;
+  }
+
+  .experience__header {
+    margin-bottom: 40px;
+  }
+
+  .experience__item {
+    padding: 24px 0;
+  }
+}
